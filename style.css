@@ -1,0 +1,55 @@
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: georgia;
+    text-align: center;
+}
+#sekcjaHeader{
+    display: flex;
+    flex-direction: row;
+}
+main{
+    display: flex;
+    flex-direction: row;
+}
+#header1,#header2{
+    background-color: #388e3c;
+    color: white;
+    height: 100px;
+}
+#header1{
+    width: 20%;
+}
+#header2{
+    width: 80%;
+}
+#sekcjaLewa,#sekcjaPrawa{
+    background-color: #DCE775;
+    width: 50%;
+    height: 780px;
+}
+footer{
+    background-color: #388e3c;
+    color: white;
+}
+table{
+    width: 80%;
+    margin: auto;
+    border: 2px #388e3c dashed;
+}
+table img{
+    height: 70px;
+}
+a{
+    color: #388e3c;
+    margin: 20px;
+    font-style: italic;
+    font-size: 200%;
+}
+p{
+    margin: 0px;
+}
+a:hover{
+    background-color: #388e3c;
+    color: #DCE775;
+}
